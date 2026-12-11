@@ -1,6 +1,6 @@
-![HaruHunab1320 2026 Git Wrapped](assets/git-wrapped-2026.png)
-
 # HaruHunab1320.sys
+
+![HaruHunab1320 2026 Git Wrapped](assets/git-wrapped-2026.png)
 
 ```
 $ ./boot
